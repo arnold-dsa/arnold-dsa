@@ -1,16 +1,133 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Arnold Munikwa 👋</h1>
 
-<!--
-**arnold-dsa/arnold-dsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Junior Software Engineer | IT & Systems Support </h3>
 
-Here are some ideas to get you started:
+<div align="center">
+<p>
+  <a href="https://www.linkedin.com/in/arnolddsa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:tamunikwa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  **Based in Zimbabwe · Open to local and remote junior software development and IT Support opportunities**
+</p>
+</div>
+
+---
+## 🛠️ Tech Stack
+
+**Languages & Web**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+**Tools, Platforms & Design**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Google Dialogflow](https://img.shields.io/badge/Dialogflow-FF9800?style=for-the-badge&logo=dialogflow&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Adobe](https://img.shields.io/badge/Adobe%20Suite-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
+
+**Networking & Systems**
+
+![Cisco](https://img.shields.io/badge/Networking%20(CCNA%20in%20progress)-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![VoIP](https://img.shields.io/badge/VoIP-Epygi-blue?style=for-the-badge)
+![Pastel](https://img.shields.io/badge/Pastel%20Partner%2019-grey?style=for-the-badge)
+![Payroll](https://img.shields.io/badge/Belina%20Payroll-grey?style=for-the-badge)
+
+---
+
+## 🧑‍💻 About Me
+
+I'm a junior software engineer in the making with a background in **IT support, web development, VoIP/networking and digital solutions**, gained across NGO and private-sector environments in Zimbabwe.
+
+I'm now building on that practical foundation with formal computing studies, applying what I learn (algorithms, databases, networking, software engineering and OOP) to hands-on projects.
+
+I'm particularly interested in opportunities where I can contribute, learn from experienced developers and grow into a well-rounded software engineer.
+
+- 🔭 Currently building and enhancing my projects carried over from my Level 4 Diploma coursework
+- 🎓 Currently studying **NCC Education Level 5 Diploma in Computing** and **CCNA 2.0**
+- 💼 **Looking for:** junior software developer / IT support / systems roles, **local (Zimbabwe) and remote**
+- 💬 **Ask me about:** WordPress & front-end development, WhatsApp chatbots with Dialogflow, Epygi VoIP, IT support
+
+
+---
+
+
+
+## 🚀 Featured Projects
+
+
+### 🔹 Front-End Web Project
+A responsive website built with **HTML5, CSS3 and JavaScript**, created as part of my *Front End Web Development* module.
+- 🔗 **Repo:** [github.com/YOUR-USERNAME/FRONTEND-REPO](https://github.com/YOUR-USERNAME/FRONTEND-REPO)
+- 🌐 **Live demo:** _add link (GitHub Pages / Netlify)_
+- **Highlights:** _e.g. responsive layout, form validation, accessibility, clean semantic structure_
+
+### 🔹 C# Object-Oriented Fitness Tracker Application *(in active development)*
+Started in my NCC Level 4 *Designing and Developing Object-Oriented Computer Programmes* module and now being **enhanced and extended** with concepts from my other courses.
+
+- 🔗 **Repo:** [github.com/YOUR-USERNAME/CSHARP-REPO](https://github.com/YOUR-USERNAME/CSHARP-REPO)
+
+### 🔹 Other Practical Work
+Hands-on projects across **networking, databases, front-end development and OOP** from my NCC coursework. More being added to my pinned repositories as I clean them up and document them.
+
+---
+
+## 💼 Professional Experience (Summary)
+
+| Role | Organisation | Period |
+|---|---|---|
+| **IT & Operations Support Officer** | Boka Investment Pvt Ltd | Jun 2024 – Present |
+| **IT & Advocacy Officer** | HelpAge Zimbabwe | Mar 2020 – Jun 2024 |
+| **VoIP Technician** | VFlex | Jan 2023 – Feb 2024 |
+| **Technical Sales & Support** | Tyflex Investments Pvt Ltd | Jan 2021 – Dec 2022 |
+
+**Highlights**
+- 🤖 Designed and launched **WhatsApp chatbots (Google Dialogflow)** for *Heal Zimbabwe Trust* and *Legal Resource Foundation*, enabling public enquiries, rights reporting, data collection and access to legal information (2022)
+- 🌐 Built and maintained organisational websites with **WordPress, HTML5 and CSS3**
+- 🖥️ Administered and audited IT systems including **Belina Payroll** and **Pastel Partner 19**
+- 📞 Installed, configured and supported **Epygi VoIP** systems
+- 🛠️ Reduced system downtime through proactive maintenance and fast issue resolution
+
+---
+
+## 🎓 Education & Certifications
+
+**Qualifications**
+- 🎓 **NCC Education Level 4 Diploma in Computing** ✅ *Completed*
+- 📘 **NCC Education Level 5 Diploma in Computing** 🔄 *In progress*
+- 🌐 **CCNA 2.0** 🔄 *In progress*
+- 📞 **Epygi VoIP Installation Specialist Certification**, MIA Telecoms (Dec 2022)
+- 💻 **International Certificate in ICT**, University of Zimbabwe (2018)
+
+**Additional Training**
+- Kotlin (Android) Development MasterClass (Apr 2024)
+- Graphics Design MasterClass (Sep 2022)
+- Digital Marketing Certificate (Jul 2022)
+- Dialogflow MasterClass: Building Smart Chatbots (Mar 2022)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm actively looking for **junior software engineering and IT roles, local and remote**. If you're hiring, or just want to talk tech, reach out:
+
+- 📧 **Email:** [Contact Me](mailto:tamunikwa@gmail.com)
+- 💼 **LinkedIn:** [Arnold dsa](https://www.linkedin.com/in/arnolddsa/)
+
+<p align="center"><i>"Learning continuously. Building practically. Improving with every project."</i> 🚀</p>
