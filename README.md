@@ -1,20 +1,19 @@
+<h2 align="center"> Hi, I'm Tapiwa Munikwa 👋</h2>
+
 <h3 align="center">Junior Software Engineer | IT & Systems Support </h3>
-
-<div align="center">
-<p>
-  <a href="https://www.linkedin.com/in/arnolddsa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tamunikwa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-</p>
-</div>
 
 <div align="center">
   <img src="./Arnold-Munikwa-arnold.dsa-Developer-Tech-Banner.png"
        width="100%"
        alt="Arnold T. Munikwa | Junior Software Engineer | arnold.dsa"/>
+<p>
+  <a href="https://www.linkedin.com/in/arnolddsa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:tamunikwa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-  
+</p> 
+
   **Based in Zimbabwe · Open to local and remote junior software development and IT Support opportunities**
+
 </div>
 
 ---
@@ -65,17 +64,16 @@ I'm particularly interested in opportunities where I can contribute, learn from 
 ---
 
 
-
 ## 🚀 Featured Projects
 
 
 ### 🔹 Front-End Web Project
-A responsive website built with **HTML5, CSS3 and JavaScript**, created as part of my *Front End Web Development* module.
-- 🔗 **Repo:****Repo:** [Coffee Roastery Ecommerce Store](https://github.com/arnold-dsa/coffee-roastery-ecommerce-store)
-- 🌐 **Live demo:** _add link (GitHub Pages / Netlify)_
-- **Highlights:** _e.g. responsive layout, form validation, accessibility, clean semantic structure_
+A responsive website built with **HTML5, CSS3 and JavaScript**.
+- 🔗 **Repo:** [Coffee Roastery Ecommerce Store](https://github.com/arnold-dsa/coffee-roastery-ecommerce-store)
+- 🌐 **Live demo:**[ _Bean Boutique Online Store)_](https://arnold-dsa.github.io/coffee-roastery-ecommerce-store/)
+- **Highlights:** _responsive layout, form validation, accessibility, clean semantic structure_
 
-### 🔹 C# Object-Oriented Fitness Tracker Application *(in active development)*
+### 🔹 C# Object-Oriented Fitness Tracker Application 
 Started in my NCC Level 4 *Designing and Developing Object-Oriented Computer Programmes* module and now being **enhanced and extended** with concepts from my other courses.
 
 - 🔗 **Repo:** [Fitness Tracker Application with C#](https://github.com/arnold-dsa/fitness-tracker-csharp)
@@ -85,7 +83,10 @@ Hands-on projects across **networking, databases, front-end development and OOP*
 
 ---
 
-## 💼 Professional Experience (Summary)
+<details>
+<summary><b> 💼 Professional Experience </b></summary>
+
+<br>
 
 | Role | Organisation | Period |
 |---|---|---|
@@ -101,9 +102,14 @@ Hands-on projects across **networking, databases, front-end development and OOP*
 - 📞 Installed, configured and supported **Epygi VoIP** systems
 - 🛠️ Reduced system downtime through proactive maintenance and fast issue resolution
 
+</details>
+
 ---
 
-## 🎓 Education & Certifications
+<details>
+<summary><b> 🎓 Education & Certifications</b></summary>
+
+<br>
 
 **Qualifications**
 - 🎓 **NCC Education Level 4 Diploma in Computing** ✅ *Completed*
@@ -117,6 +123,8 @@ Hands-on projects across **networking, databases, front-end development and OOP*
 - Graphics Design MasterClass (Sep 2022)
 - Digital Marketing Certificate (Jul 2022)
 - Dialogflow MasterClass: Building Smart Chatbots (Mar 2022)
+
+</details>
 
 ---
 
