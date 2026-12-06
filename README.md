@@ -1,6 +1,6 @@
-<h2 align="center"> Hi, I'm Tapiwa Munikwa 👋</h2>
+<h2 align="center"> Hi, I'm Arnold Tapiwa Munikwa 👋</h2>
 
-<h3 align="center">Junior Software Engineer | IT & Systems Support </h3>
+<h3 align="center"> <code> Junior Software Engineer | IT & Systems Support </code> </h3>
 
 <div align="center">
   <img src="./Arnold-Munikwa-arnold.dsa-Developer-Tech-Banner.png"
@@ -17,7 +17,7 @@
 </div>
 
 ---
-## 🛠️ Tech Stack
+## 🛠️ My Toolbox
 
 **Languages & Web**
 
@@ -130,10 +130,12 @@ Hands-on projects across **networking, databases, front-end development and OOP*
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+<div align="center">
+
+<img height="180" alt="Arnold's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=arnold-dsa&show_icons=true&theme=radical&hide_border=true" />
+<img height="180" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arnold-dsa&layout=compact&langs_count=6&theme=radical&hide_border=true" />
+
+</div>
 
 ---
 
