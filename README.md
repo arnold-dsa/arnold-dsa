@@ -132,8 +132,11 @@ Hands-on projects across **networking, databases, front-end development and OOP*
 
 <div align="center">
 
-<img height="180" alt="Arnold's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=arnold-dsa&show_icons=true&theme=radical&hide_border=true" />
-<img height="180" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arnold-dsa&layout=compact&langs_count=6&theme=radical&hide_border=true" />
+<!-- Stats card hidden until the numbers grow
+<img height="180" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=arnold-dsa&show_icons=true&bg_color=030712&title_color=0A84FF&text_color=FFFFFF&icon_color=1E90FF&ring_color=0A84FF&border_color=0A3D91" />
+-->
+
+<img height="180" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arnold-dsa&layout=compact&langs_count=6&bg_color=030712&title_color=0A84FF&text_color=FFFFFF&border_color=0A3D91" />
 
 </div>
 
